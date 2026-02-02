@@ -1,0 +1,34 @@
+﻿Analyzing Fitness App...                                        
+
+warning - The member 'setState' can only be used within instance members of subclasses of 'State' - lib\presentation\home\home_screen.dart:249:16 - invalid_use_of_protected_member
+  error - Target of URI doesn't exist: '../models/health_data.dart' - lib\providers\health_provider.dart:6:8 - uri_does_not_exist
+  error - The name 'VitalsData' isn't a type, so it can't be used as a type argument - lib\providers\health_provider.dart:20:8 - non_type_as_type_argument
+  error - Undefined class 'UserProfile' - lib\providers\health_provider.dart:21:3 - undefined_class
+  error - The method 'UserProfile' isn't defined for the type 'HealthProvider' - lib\providers\health_provider.dart:21:30 - undefined_method
+  error - The name 'VitalsData' isn't a type, so it can't be used as a type argument - lib\providers\health_provider.dart:29:8 - non_type_as_type_argument
+  error - Undefined class 'UserProfile' - lib\providers\health_provider.dart:30:3 - undefined_class
+  error - Undefined class 'VitalsData' - lib\providers\health_provider.dart:102:18 - undefined_class
+  error - Undefined class 'UserProfile' - lib\providers\health_provider.dart:113:22 - undefined_class
+  error - The method 'UserProfile' isn't defined for the type 'HealthProvider' - lib\providers\health_provider.dart:139:24 - undefined_method
+warning - Unused import: 'package:flutter/material.dart' - test\widget_test.dart:1:8 - unused_import
+warning - Unused import: 'package:provider/provider.dart' - test\widget_test.dart:3:8 - unused_import
+
+flutter : 12 issues 
+found. (ran in 4.3s)
+At line:1 char:1
++ flutter analyze 
+2>&1 | Out-File 
+-FilePath 
+analyze_output.txt 
+-Encodin ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (12 issues    
+ found. (ran in 4.    
+3s):String) [], R    
+emoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
